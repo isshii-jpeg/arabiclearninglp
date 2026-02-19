@@ -114,7 +114,7 @@ export default function Footer() {
               backgroundClip: "text",
             }}
           >
-            LinguaPortfolio
+            Multilingual Reader
           </span>
         </motion.div>
 
@@ -125,7 +125,7 @@ export default function Footer() {
           transition={{ duration: 0.45, delay: 0.1 }}
           className="text-zinc-600 text-sm tracking-wide mb-14"
         >
-          言葉を、目に見える資産へ。
+          マイナー言語の聖域へ、ようこそ。
         </motion.p>
 
         {/* 区切りライン */}
@@ -153,7 +153,10 @@ export default function Footer() {
           </AnimatePresence>
 
           {/* CTA ボタン (gacha-glow × Diamond) */}
-          <motion.button
+          <motion.a
+            href="https://arabiclearning-eight.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.96 }}
             animate={{
@@ -179,9 +182,9 @@ export default function Footer() {
                 background: "linear-gradient(135deg,rgba(255,255,255,0.12) 0%,transparent 55%)",
               }}
             />
-            <span aria-hidden className="relative z-10 text-xl">💎</span>
+            <span aria-hidden className="relative z-10 text-xl">🗺️</span>
             <span className="relative z-10">
-              あなたのポートフォリオを、今すぐ始める
+              聖域への扉を、今すぐ開く
             </span>
             <motion.span
               aria-hidden
@@ -191,7 +194,7 @@ export default function Footer() {
             >
               →
             </motion.span>
-          </motion.button>
+          </motion.a>
 
           {/* ボタン下注釈 */}
           <p className="mt-3 text-[11px] text-zinc-700">
@@ -207,7 +210,7 @@ export default function Footer() {
           className="mt-20 pt-8 border-t border-zinc-900 flex flex-col sm:flex-row
                      items-center justify-between gap-3 text-[11px] text-zinc-700"
         >
-          <p>© 2026 LinguaPortfolio. All rights reserved.</p>
+          <p>© 2026 Multilingual Reader. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <span
               className="font-medium"

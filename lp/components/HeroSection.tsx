@@ -183,8 +183,8 @@ export default function HeroSection() {
                 color: "#a78bfa",
               }}
             >
-              <span aria-hidden>💎</span>
-              <span>多言語学習ダッシュボード</span>
+              <span aria-hidden>🗺️</span>
+              <span>マイナー言語の探求者へ</span>
             </motion.div>
 
             {/* メインキャッチコピー（cinema-text-glitch） */}
@@ -268,7 +268,10 @@ export default function HeroSection() {
               className="space-y-3"
             >
               {/* ボタン本体 */}
-              <motion.button
+              <motion.a
+                href="https://arabiclearning-eight.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group relative inline-flex items-center gap-3 px-8 py-4 rounded-2xl text-white font-bold text-base sm:text-lg transition-transform duration-150 active:scale-[0.97]"
                 style={{ background: DIAMOND_BAR }}
                 whileHover={{ scale: 1.03 }}
@@ -298,9 +301,9 @@ export default function HeroSection() {
                       "linear-gradient(135deg,rgba(255,255,255,0.15) 0%,transparent 60%)",
                   }}
                 />
-                <span aria-hidden className="text-xl relative z-10">💎</span>
+                <span aria-hidden className="text-xl relative z-10">🗺️</span>
                 <span className="relative z-10">
-                  今すぐポートフォリオを構築する
+                  聖域への扉を、今すぐ開く
                 </span>
                 <motion.span
                   aria-hidden
@@ -310,7 +313,7 @@ export default function HeroSection() {
                 >
                   →
                 </motion.span>
-              </motion.button>
+              </motion.a>
 
               <p className="text-[11px] text-zinc-700 pl-1">
                 無料でスタート · クレジットカード不要

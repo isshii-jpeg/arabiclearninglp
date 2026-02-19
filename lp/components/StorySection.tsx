@@ -25,7 +25,7 @@ const QUOTE_PARTS = [
     highlight: false,
   },
   {
-    text: "語彙を増やすことは、誰にも奪われない知的な『資産』を積み上げること。",
+    text: "語彙を増やすことは、誰にも踏み荒らせない知の『聖域』を広げること。",
     highlight: true,
   },
   {

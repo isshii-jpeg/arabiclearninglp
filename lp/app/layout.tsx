@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "その言葉は、あなたの資産になる。| 多言語学習ダッシュボード",
+  title: "言葉は、あなただけの『聖域』になる。| Multilingual Reader",
   description:
-    "単語を覚えるのではない。多言語のポートフォリオを築く。作家の視点と、RPGの興奮が交差する、全く新しい言語学習ダッシュボード。",
+    "教材がない。辞書が足りない。そんな孤独な探求は、もう終わりだ。マイナー言語の荒野を『庭園』へと変える、探求者のための読解・語彙学習アプリ。",
 };
 
 export default function RootLayout({

@@ -429,7 +429,7 @@ export default function FeaturesSection() {
             transition={{ duration: 0.55, delay: 0.1 }}
             className="text-[clamp(2rem,4.5vw,3.2rem)] font-bold text-white leading-tight tracking-tight"
           >
-            言語を、
+            荒野を、
             <span
               style={{
                 background: DIAMOND_BAR,
@@ -438,9 +438,9 @@ export default function FeaturesSection() {
                 backgroundClip: "text",
               }}
             >
-              資産
+              聖域
             </span>
-            として扱う。
+            へと変える。
           </motion.h2>
 
           <motion.p
@@ -449,9 +449,9 @@ export default function FeaturesSection() {
             transition={{ duration: 0.5, delay: 0.22 }}
             className="mt-4 text-zinc-500 text-base max-w-xl mx-auto leading-relaxed"
           >
-            単なる暗記アプリではない。あなたの語彙を{" "}
-            <span className="text-zinc-300">Bronze → Diamond</span>{" "}
-            へと育てる、3つのコアエンジン。
+            教材のない荒野を踏み越え、語彙という宝を集める。
+            あなたの冒険を支える、{" "}
+            <span className="text-zinc-300">3つのコアエンジン。</span>
           </motion.p>
         </div>
 
